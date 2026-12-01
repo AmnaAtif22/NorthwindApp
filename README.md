@@ -1,4 +1,4 @@
-# NorthwindApp
+
 # Northwind Android App
 
 Eine einfache Android-App zur Anzeige von Kundendaten aus der Northwind-Beispieldatenbank. Die Anwendung basiert auf Java, SQLite und AndroidX.
